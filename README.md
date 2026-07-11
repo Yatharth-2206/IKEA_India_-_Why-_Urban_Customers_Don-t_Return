@@ -1,6 +1,6 @@
 # IKEA India — Why Urban Customers Don't Return
 
-![IKEA India Case Study Cover](cover.png)
+![IKEA India Case Study Cover](Cover.png)
 
 A business analytics case study on customer retention: reframing a churn problem into real customer needs, prioritising the right opportunity with a scoring framework, and designing the qualitative research to investigate it.
 
@@ -40,7 +40,7 @@ The goal at this stage isn't to propose a fix — it's to make sure that whateve
 ## 👤 Author
 
 **Yatharth Aphale**
-B.Com | Business Analytics & Data Analytics
+Business Analytics & Data Analytics
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/yatharth-aphale-338b203b8)
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Yatharth-2206)
